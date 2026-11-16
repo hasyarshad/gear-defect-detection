@@ -1,0 +1,16 @@
+torch>=2.6
+torchvision>=0.21
+ultralytics
+rfdetr[train]
+onnx
+onnxruntime-gpu
+pycocotools
+imagehash
+transformers
+accelerate
+matplotlib
+opencv-python
+pillow
+pyyaml
+numpy
+scipy
