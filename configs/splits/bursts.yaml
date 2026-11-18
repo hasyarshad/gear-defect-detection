@@ -1,0 +1,20 @@
+# Camera_601 photos come in 13 bursts (a new burst starts after a pause of more than 5 s).
+# Each session shows one condition. Whole bursts go to one split.
+gap_seconds: 5
+bursts:
+  - {start: "143609", photos: 163, session: missing_tooth, split: val}
+  - {start: "143746", photos: 181, session: missing_tooth, split: train}
+  - {start: "143804", photos: 172, session: missing_tooth, split: test}
+  - {start: "143821", photos: 206, session: missing_tooth, split: train}
+  - {start: "143842", photos: 257, session: missing_tooth, split: train}
+  - {start: "144105", photos: 42,  session: chipped_tooth, split: train}
+  - {start: "144119", photos: 116, session: chipped_tooth, split: val}
+  - {start: "144134", photos: 210, session: chipped_tooth, split: test}
+  - {start: "144154", photos: 632, session: chipped_tooth, split: train}
+  - {start: "144557", photos: 46,  session: no_tooth_defect, split: train}
+  - {start: "144626", photos: 106, session: no_tooth_defect, split: val}
+  - {start: "144641", photos: 524, session: no_tooth_defect, split: train}
+  - {start: "144745", photos: 323, session: no_tooth_defect, split: test}
+# One photo of the no_tooth_defect session carries a missing_tooth box on a mark on the gear face.
+drop_boxes:
+  - Camera_601-Snapshot-20180927144802-848215253769_JPG_jpg

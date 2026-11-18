@@ -1,0 +1,7 @@
+# Class IDs of the Roboflow export and what they show. The exported names are lines of a README
+# file, so these names come from looking at crops of each ID (results/figures/class_*_crops.jpg).
+keep:
+  3: missing_tooth    # a gap where a whole tooth is gone
+  5: chipped_tooth    # one tooth with its tip broken short
+# IDs 0, 1, 2 and 4 have 20 boxes in total, all on photos from other sources.
+drop: [0, 1, 2, 4]
