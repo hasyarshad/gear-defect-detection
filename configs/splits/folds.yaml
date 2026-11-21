@@ -1,0 +1,8 @@
+# Four folds of whole recording bursts (burst numbers as in bursts.yaml and manifest.csv).
+# Each fold holds one group from every session; the two smallest missing_tooth bursts share a fold.
+# Fold f is the test set of run f, fold f+1 (wrapping) its validation set, the other two its training set.
+folds:
+  0: [1, 8, 9]       # 181 missing, 632 chipped, 46 no defect
+  1: [3, 7, 12]      # 206 missing, 210 chipped, 323 no defect
+  2: [4, 6, 11]      # 257 missing, 116 chipped, 524 no defect
+  3: [0, 2, 5, 10]   # 335 missing, 42 chipped, 106 no defect
