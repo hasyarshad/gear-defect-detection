@@ -1,0 +1,206 @@
+{
+ "name": "yolo26s_e100_cv_f3_s0",
+ "data": "fold3",
+ "iou_match": 0.5,
+ "coco": {
+  "val": {
+   "ap50_95": 0.12364244735379544,
+   "ap50": 0.47179025876123515,
+   "ap75": 0.007854317758356332,
+   "ap_small": 0.1058325736184501,
+   "ap_medium": 0.10224144345227003,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.06959902065606044,
+     "ap50": 0.24450152581435666,
+     "ap_small": 0.033978635958833985
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.1776858740515304,
+     "ap50": 0.6990789917081137,
+     "ap_small": 0.17768651127806617
+    }
+   }
+  },
+  "test": {
+   "ap50_95": 0.5867100790276205,
+   "ap50": 1.0,
+   "ap75": 0.6373515375316694,
+   "ap_small": 0.6026432300885721,
+   "ap_medium": 0.48852958014531117,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.5025251810673771,
+     "ap50": 1.0,
+     "ap_small": 0.5343914831892802
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.670894976987864,
+     "ap50": 1.0,
+     "ap_small": 0.670894976987864
+    }
+   }
+  }
+ },
+ "threshold_choice": {
+  "rule": "middle of the range of thresholds with the highest box F1 on val",
+  "val_f1_max": 0.6603636363636364,
+  "range": [
+   0.32,
+   0.32
+  ],
+  "threshold": 0.32
+ },
+ "val": {
+  "threshold": 0.32,
+  "boxes": {
+   "tp": 454,
+   "fp": 108,
+   "fn": 359,
+   "precision": 0.8078291814946619,
+   "recall": 0.5584255842558425,
+   "f1": 0.6603636363636364
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 40,
+    "fp": 3,
+    "fn": 141,
+    "precision": 0.9302325581395349,
+    "recall": 0.22099447513812154,
+    "f1": 0.35714285714285715
+   },
+   "chipped_tooth": {
+    "tp": 414,
+    "fp": 105,
+    "fn": 218,
+    "precision": 0.7976878612716763,
+    "recall": 0.6550632911392406,
+    "f1": 0.7193744569939183
+   }
+  },
+  "image_level": {
+   "defective_images": 813,
+   "with_correct_detection": 454,
+   "defect_recall": 0.5584255842558425,
+   "defect_free_images": 46,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test": {
+  "threshold": 0.32,
+  "boxes": {
+   "tp": 377,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 335,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "chipped_tooth": {
+    "tp": 42,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "image_level": {
+   "defective_images": 377,
+   "with_correct_detection": 377,
+   "defect_recall": 1.0,
+   "defect_free_images": 106,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test_at_range_ends": [
+  {
+   "threshold": 0.32,
+   "boxes": {
+    "tp": 377,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 335,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "chipped_tooth": {
+     "tp": 42,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "image_level": {
+    "defective_images": 377,
+    "with_correct_detection": 377,
+    "defect_recall": 1.0,
+    "defect_free_images": 106,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  },
+  {
+   "threshold": 0.32,
+   "boxes": {
+    "tp": 377,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 335,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "chipped_tooth": {
+     "tp": 42,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "image_level": {
+    "defective_images": 377,
+    "with_correct_detection": 377,
+    "defect_recall": 1.0,
+    "defect_free_images": 106,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  }
+ ]
+}

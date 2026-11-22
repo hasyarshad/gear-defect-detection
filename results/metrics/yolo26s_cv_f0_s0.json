@@ -1,0 +1,56 @@
+{
+ "name": "yolo26s_cv_f0_s0",
+ "model": "yolo26s.pt",
+ "data": "fold0",
+ "imgsz": 640,
+ "epochs_requested": 100,
+ "epochs_run": 37,
+ "batch": 32,
+ "seed": 0,
+ "train_seconds": 241.612,
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "augmentation": "ultralytics defaults",
+ "note": "default confidence sweep of the validator; no operating threshold chosen yet",
+ "val": {
+  "images": 739,
+  "map50": 0.6843577890450587,
+  "map50_95": 0.41450945282444385,
+  "precision": 0.9040956510963166,
+  "recall": 0.529019935623769,
+  "per_class": {
+   "missing_tooth": {
+    "ap50": 0.9996175652312292,
+    "ap50_95": 0.6534477020387647,
+    "precision": 0.8081913021926332,
+    "recall": 1.0
+   },
+   "chipped_tooth": {
+    "ap50": 0.36909801285888816,
+    "ap50_95": 0.175571203610123,
+    "precision": 1.0,
+    "recall": 0.05803987124753808
+   }
+  }
+ },
+ "test": {
+  "images": 859,
+  "map50": 0.13979637269823206,
+  "map50_95": 0.02977078741052639,
+  "precision": 0.23120529928481232,
+  "recall": 0.20923528774649,
+  "per_class": {
+   "missing_tooth": {
+    "ap50": 0.10448729504736085,
+    "ap50_95": 0.023759146585834993,
+    "precision": 0.18483764800301725,
+    "recall": 0.23176171473348633
+   },
+   "chipped_tooth": {
+    "ap50": 0.17510545034910327,
+    "ap50_95": 0.035782428235217795,
+    "precision": 0.2775729505666074,
+    "recall": 0.18670886075949367
+   }
+  }
+ }
+}
