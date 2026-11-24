@@ -1,0 +1,206 @@
+{
+ "name": "rfdetr_s_cv_f1_s0",
+ "data": "fold1",
+ "iou_match": 0.5,
+ "coco": {
+  "val": {
+   "ap50_95": 0.6549714831829264,
+   "ap50": 1.0,
+   "ap75": 0.7815164092298776,
+   "ap_small": 0.658918086748186,
+   "ap_medium": 0.678194555331295,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.6825629229446577,
+     "ap50": 1.0,
+     "ap_small": 0.6904080869651031
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.627380043421195,
+     "ap50": 1.0,
+     "ap_small": 0.6274280865312688
+    }
+   }
+  },
+  "test": {
+   "ap50_95": 0.5307891402839138,
+   "ap50": 1.0,
+   "ap75": 0.5155267175966494,
+   "ap_small": 0.5310995642998979,
+   "ap_medium": 0.6659725413471361,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.6642311555993817,
+     "ap50": 1.0,
+     "ap_small": 0.6648115497192577
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.3973471249684458,
+     "ap50": 1.0,
+     "ap_small": 0.39738757888053783
+    }
+   }
+  }
+ },
+ "threshold_choice": {
+  "rule": "middle of the range of thresholds with the highest box F1 on val",
+  "val_f1_max": 1.0,
+  "range": [
+   0.43,
+   0.8
+  ],
+  "threshold": 0.61
+ },
+ "val": {
+  "threshold": 0.61,
+  "boxes": {
+   "tp": 373,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 257,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "chipped_tooth": {
+    "tp": 116,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "image_level": {
+   "defective_images": 373,
+   "with_correct_detection": 373,
+   "defect_recall": 1.0,
+   "defect_free_images": 524,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test": {
+  "threshold": 0.61,
+  "boxes": {
+   "tp": 408,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.9807692307692307,
+   "f1": 0.9902912621359222
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 206,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "chipped_tooth": {
+    "tp": 202,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.9619047619047619,
+    "f1": 0.9805825242718447
+   }
+  },
+  "image_level": {
+   "defective_images": 416,
+   "with_correct_detection": 408,
+   "defect_recall": 0.9807692307692307,
+   "defect_free_images": 323,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test_at_range_ends": [
+  {
+   "threshold": 0.43,
+   "boxes": {
+    "tp": 413,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.9927884615384616,
+    "f1": 0.9963811821471652
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 206,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "chipped_tooth": {
+     "tp": 207,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.9857142857142858,
+     "f1": 0.9928057553956835
+    }
+   },
+   "image_level": {
+    "defective_images": 416,
+    "with_correct_detection": 413,
+    "defect_recall": 0.9927884615384616,
+    "defect_free_images": 323,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  },
+  {
+   "threshold": 0.8,
+   "boxes": {
+    "tp": 377,
+    "fp": 0,
+    "fn": 39,
+    "precision": 1.0,
+    "recall": 0.90625,
+    "f1": 0.9508196721311475
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 206,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "chipped_tooth": {
+     "tp": 171,
+     "fp": 0,
+     "fn": 39,
+     "precision": 1.0,
+     "recall": 0.8142857142857143,
+     "f1": 0.8976377952755905
+    }
+   },
+   "image_level": {
+    "defective_images": 416,
+    "with_correct_detection": 377,
+    "defect_recall": 0.90625,
+    "defect_free_images": 323,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  }
+ ]
+}

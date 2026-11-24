@@ -1,0 +1,206 @@
+{
+ "name": "rfdetr_s_cv_f2_s0",
+ "data": "fold2",
+ "iou_match": 0.5,
+ "coco": {
+  "val": {
+   "ap50_95": 0.589396336405238,
+   "ap50": 0.9966818784304307,
+   "ap75": 0.6632068329705384,
+   "ap_small": 0.5884359724463512,
+   "ap_medium": 0.630420369905026,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.6250699685559068,
+     "ap50": 1.0,
+     "ap_small": 0.6230915882018282
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.5537227042545693,
+     "ap50": 0.9933637568608614,
+     "ap_small": 0.5537803566908741
+    }
+   }
+  },
+  "test": {
+   "ap50_95": 0.6051814960016866,
+   "ap50": 0.99487879822465,
+   "ap75": 0.6710899065679056,
+   "ap_small": 0.6243797266018668,
+   "ap_medium": 0.6600597924272085,
+   "ap_large": -1.0,
+   "per_class": {
+    "missing_tooth": {
+     "ap50_95": 0.6770403233049694,
+     "ap50": 1.0,
+     "ap_small": 0.7152508864453699
+    },
+    "chipped_tooth": {
+     "ap50_95": 0.5333226686984037,
+     "ap50": 0.9897575964493001,
+     "ap_small": 0.5335085667583637
+    }
+   }
+  }
+ },
+ "threshold_choice": {
+  "rule": "middle of the range of thresholds with the highest box F1 on val",
+  "val_f1_max": 0.9973474801061007,
+  "range": [
+   0.12,
+   0.21
+  ],
+  "threshold": 0.16
+ },
+ "val": {
+  "threshold": 0.16,
+  "boxes": {
+   "tp": 376,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.9973474801061007,
+   "recall": 0.9973474801061007,
+   "f1": 0.9973474801061007
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 335,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "chipped_tooth": {
+    "tp": 41,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9761904761904762,
+    "recall": 0.9761904761904762,
+    "f1": 0.9761904761904762
+   }
+  },
+  "image_level": {
+   "defective_images": 377,
+   "with_correct_detection": 376,
+   "defect_recall": 0.9973474801061007,
+   "defect_free_images": 106,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test": {
+  "threshold": 0.16,
+  "boxes": {
+   "tp": 365,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.9785522788203753,
+   "f1": 0.9891598915989159
+  },
+  "per_class": {
+   "missing_tooth": {
+    "tp": 257,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "chipped_tooth": {
+    "tp": 108,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.9310344827586207,
+    "f1": 0.9642857142857143
+   }
+  },
+  "image_level": {
+   "defective_images": 373,
+   "with_correct_detection": 365,
+   "defect_recall": 0.9785522788203753,
+   "defect_free_images": 524,
+   "with_any_detection": 0,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "test_at_range_ends": [
+  {
+   "threshold": 0.12,
+   "boxes": {
+    "tp": 366,
+    "fp": 1,
+    "fn": 7,
+    "precision": 0.997275204359673,
+    "recall": 0.9812332439678284,
+    "f1": 0.9891891891891892
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 257,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9961240310077519,
+     "recall": 1.0,
+     "f1": 0.9980582524271845
+    },
+    "chipped_tooth": {
+     "tp": 109,
+     "fp": 0,
+     "fn": 7,
+     "precision": 1.0,
+     "recall": 0.9396551724137931,
+     "f1": 0.9688888888888889
+    }
+   },
+   "image_level": {
+    "defective_images": 373,
+    "with_correct_detection": 366,
+    "defect_recall": 0.9812332439678284,
+    "defect_free_images": 524,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  },
+  {
+   "threshold": 0.21,
+   "boxes": {
+    "tp": 362,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.9705093833780161,
+    "f1": 0.9850340136054422
+   },
+   "per_class": {
+    "missing_tooth": {
+     "tp": 257,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "chipped_tooth": {
+     "tp": 105,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.9051724137931034,
+     "f1": 0.9502262443438914
+    }
+   },
+   "image_level": {
+    "defective_images": 373,
+    "with_correct_detection": 362,
+    "defect_recall": 0.9705093833780161,
+    "defect_free_images": 524,
+    "with_any_detection": 0,
+    "false_alarm_rate": 0.0
+   }
+  }
+ ]
+}
