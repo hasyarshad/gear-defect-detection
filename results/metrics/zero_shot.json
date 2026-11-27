@@ -1,0 +1,415 @@
+{
+ "owlv2": {
+  "model": "google/owlv2-base-patch16-ensemble",
+  "queries_tried": [
+   "a missing gear tooth",
+   "a gap where a gear tooth is missing",
+   "a chipped gear tooth",
+   "a broken gear tooth",
+   "a damaged gear tooth",
+   "a chipped tooth",
+   "a crack",
+   "a defect on a gear"
+  ],
+  "boxes_kept_per_query": 20,
+  "selection": "per fold: queries with the highest AP50 on the validation fold, then the threshold rule of the trained detectors",
+  "two_classes": {
+   "by_fold": [
+    {
+     "fold": 0,
+     "queries": {
+      "missing_tooth": "a missing gear tooth",
+      "chipped_tooth": "a broken gear tooth"
+     },
+     "val_ap50": 0.00020724263638650974,
+     "val_f1_max": 0.0022757697456492637,
+     "threshold": 0.04,
+     "ap50": 0.0020472384921196127,
+     "ap50_95": 0.00032564197127285847,
+     "boxes": {
+      "tp": 200,
+      "fp": 34012,
+      "fn": 613,
+      "precision": 0.0058459020226821,
+      "recall": 0.24600246002460024,
+      "f1": 0.01142041399000714
+     },
+     "defective_images": 813,
+     "with_correct_detection": 200,
+     "defect_recall": 0.24600246002460024,
+     "defect_free_images": 46,
+     "with_any_detection": 46,
+     "false_alarm_rate": 1.0
+    },
+    {
+     "fold": 1,
+     "queries": {
+      "missing_tooth": "a missing gear tooth",
+      "chipped_tooth": "a chipped tooth"
+     },
+     "val_ap50": 0.00019160631289577015,
+     "val_f1_max": 0.0,
+     "threshold": 0.5,
+     "ap50": 2.0789973542769865e-05,
+     "ap50_95": 3.840563925497841e-06,
+     "boxes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 416,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "defective_images": 416,
+     "with_correct_detection": 0,
+     "defect_recall": 0.0,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "queries": {
+      "missing_tooth": "a missing gear tooth",
+      "chipped_tooth": "a chipped tooth"
+     },
+     "val_ap50": 0.00023077994336607137,
+     "val_f1_max": 0.0,
+     "threshold": 0.5,
+     "ap50": 0.00019160631289577015,
+     "ap50_95": 5.232938632872471e-05,
+     "boxes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 373,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "defective_images": 373,
+     "with_correct_detection": 0,
+     "defect_recall": 0.0,
+     "defect_free_images": 524,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 3,
+     "queries": {
+      "missing_tooth": "a missing gear tooth",
+      "chipped_tooth": "a chipped gear tooth"
+     },
+     "val_ap50": 0.0021802902635558816,
+     "val_f1_max": 0.01155230465575293,
+     "threshold": 0.04,
+     "ap50": 0.0001902510190334208,
+     "ap50_95": 6.602158090751324e-05,
+     "boxes": {
+      "tp": 11,
+      "fp": 19089,
+      "fn": 366,
+      "precision": 0.0005759162303664922,
+      "recall": 0.029177718832891247,
+      "f1": 0.0011295374030908252
+     },
+     "defective_images": 377,
+     "with_correct_detection": 11,
+     "defect_recall": 0.029177718832891247,
+     "defect_free_images": 106,
+     "with_any_detection": 106,
+     "false_alarm_rate": 1.0
+    }
+   ],
+   "ap50_mean": 0.0006124714493978934,
+   "ap50_std": 0.0008312702615110558,
+   "ap50_95_mean": 0.00011195837560864857,
+   "defective_images": 1979,
+   "with_correct_detection": 211,
+   "image_defect_recall": 0.10661950480040425,
+   "defect_free_images": 999,
+   "with_any_detection": 152,
+   "image_false_alarm_rate": 0.15215215215215216
+  },
+  "one_class_defect": {
+   "by_fold": [
+    {
+     "fold": 0,
+     "queries": {
+      "defect": "a crack"
+     },
+     "val_ap50": 0.0005737520602914892,
+     "val_f1_max": 0.0,
+     "threshold": 0.5,
+     "ap50": 0.0009403544452463466,
+     "ap50_95": 0.00018752511686885624,
+     "boxes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 813,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "defective_images": 813,
+     "with_correct_detection": 0,
+     "defect_recall": 0.0,
+     "defect_free_images": 46,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 1,
+     "queries": {
+      "defect": "a chipped tooth"
+     },
+     "val_ap50": 0.00011975394555985634,
+     "val_f1_max": 0.0,
+     "threshold": 0.5,
+     "ap50": 2.114466652217811e-05,
+     "ap50_95": 4.369180588552293e-06,
+     "boxes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 416,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "defective_images": 416,
+     "with_correct_detection": 0,
+     "defect_recall": 0.0,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "queries": {
+      "defect": "a chipped tooth"
+     },
+     "val_ap50": 6.366343265270934e-05,
+     "val_f1_max": 0.0,
+     "threshold": 0.5,
+     "ap50": 0.00011975394555985634,
+     "ap50_95": 3.399432462273234e-05,
+     "boxes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 373,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "defective_images": 373,
+     "with_correct_detection": 0,
+     "defect_recall": 0.0,
+     "defect_free_images": 524,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 3,
+     "queries": {
+      "defect": "a chipped gear tooth"
+     },
+     "val_ap50": 0.003312984390579029,
+     "val_f1_max": 0.02420208743004084,
+     "threshold": 0.08,
+     "ap50": 5.223940590200426e-05,
+     "ap50_95": 1.840262026494472e-05,
+     "boxes": {
+      "tp": 1,
+      "fp": 3196,
+      "fn": 376,
+      "precision": 0.00031279324366593683,
+      "recall": 0.002652519893899204,
+      "f1": 0.0005595970900951316
+     },
+     "defective_images": 377,
+     "with_correct_detection": 1,
+     "defect_recall": 0.002652519893899204,
+     "defect_free_images": 106,
+     "with_any_detection": 87,
+     "false_alarm_rate": 0.8207547169811321
+    }
+   ],
+   "ap50_mean": 0.0002833731158075963,
+   "ap50_std": 0.00038097974079110303,
+   "ap50_95_mean": 6.10728105862714e-05,
+   "defective_images": 1979,
+   "with_correct_detection": 1,
+   "image_defect_recall": 0.0005053057099545225,
+   "defect_free_images": 999,
+   "with_any_detection": 87,
+   "image_false_alarm_rate": 0.08708708708708708
+  }
+ },
+ "vlm": {
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "question": "Is any tooth on this gear broken, chipped or missing? Answer yes or no.",
+  "photos": 2978,
+  "answers_not_yes_or_no": 0,
+  "defective_images": 1979,
+  "answered_yes_on_defective": 0,
+  "image_defect_recall": 0.0,
+  "defect_free_images": 999,
+  "answered_yes_on_defect_free": 0,
+  "image_false_alarm_rate": 0.0,
+  "accuracy": 0.33546004029550036,
+  "recall_by_class": {
+   "missing_tooth": 0.0,
+   "chipped_tooth": 0.0
+  },
+  "boxes": {
+   "prompt": "One tooth on this gear is broken, chipped or missing. Locate it and output its bounding box as JSON in the form {\"bbox_2d\": [x1, y1, x2, y2]}.",
+   "asked": 20,
+   "parsed": 20,
+   "hits_iou50_if_pixels": 0,
+   "hits_iou50_if_thousandths": 0,
+   "overlaps_label_if_pixels": 0,
+   "overlaps_label_if_thousandths": 0,
+   "rows": [
+    {
+     "file": "Camera_601-Snapshot-20180927143609-846827676139.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [550, 238, 607, 298]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143615-846840321246.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 770, 522, 825]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143749-847022175121.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 71, 522, 130]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143755-847034822662.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [427, 680, 500, 730]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143809-847062001707.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [357, 422, 411, 472]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143824-847091087488.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [488, 68, 538, 120]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143830-847103715720.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [427, 652, 483, 700]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143843-847127293520.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [372, 71, 422, 130]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143849-847139936383.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 217, 530, 270]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927143856-847152563788.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [357, 231, 427, 288]\n}\n```",
+     "class": "missing_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144121-847435067881.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 248, 522, 288]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144134-847461199245.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 231, 512, 278]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144141-847473849510.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [500, 857, 550, 907]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144155-847500838117.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [305, 238, 372, 305]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144201-847513450555.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [427, 788, 477, 838]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144208-847526115483.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [457, 303, 500, 350]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144214-847538744678.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [402, 822, 452, 882]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144226-847562456750.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [427, 802, 477, 857]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144233-847575116356.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [570, 807, 620, 867]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    },
+    {
+     "file": "Camera_601-Snapshot-20180927144239-847587871580.jpg",
+     "answer": "```json\n{\n  \"bbox_2d\": [472, 315, 522, 365]\n}\n```",
+     "class": "chipped_tooth",
+     "iou_if_pixels": 0.0,
+     "iou_if_thousandths": 0.0
+    }
+   ]
+  }
+ }
+}
