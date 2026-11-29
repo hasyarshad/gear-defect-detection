@@ -1,0 +1,386 @@
+{
+ "hardware": {
+  "cpu": "AMD Ryzen 9 9950X",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "onnxruntime": "1.32.0",
+  "python": "3.11.18"
+ },
+ "parity": {
+  "fold1": {
+   "images": 50,
+   "score_threshold": 0.3,
+   "images_with_different_detection_count": 0,
+   "images_with_same_classes": 50,
+   "max_box_difference_px": 0.0010833740234375,
+   "max_score_difference": 4.7206878662109375e-05,
+   "pytorch_device": "cpu",
+   "onnx_provider": "CPUExecutionProvider"
+  }
+ },
+ "build": {
+  "fold1": {
+   "size_mb": {
+    "fp32": 115.138284,
+    "int8": 30.90789
+   },
+   "int8": {
+    "method": "ONNX Runtime static quantisation, QDQ, per-channel weights, MinMax calibration",
+    "calibration_images": 256,
+    "calibration_source": "train images of the fold, evenly spaced by file name"
+   }
+  },
+  "fold0": {
+   "size_mb": {
+    "fp32": 115.138284,
+    "int8": 30.907889
+   },
+   "int8": {
+    "method": "ONNX Runtime static quantisation, QDQ, per-channel weights, MinMax calibration",
+    "calibration_images": 256,
+    "calibration_source": "train images of the fold, evenly spaced by file name"
+   }
+  },
+  "fold2": {
+   "size_mb": {
+    "fp32": 115.138284,
+    "int8": 30.907881
+   },
+   "int8": {
+    "method": "ONNX Runtime static quantisation, QDQ, per-channel weights, MinMax calibration",
+    "calibration_images": 256,
+    "calibration_source": "train images of the fold, evenly spaced by file name"
+   }
+  },
+  "fold3": {
+   "size_mb": {
+    "fp32": 115.138284,
+    "int8": 30.907883
+   },
+   "int8": {
+    "method": "ONNX Runtime static quantisation, QDQ, per-channel weights, MinMax calibration",
+    "calibration_images": 256,
+    "calibration_source": "train images of the fold, evenly spaced by file name"
+   }
+  }
+ },
+ "accuracy": {
+  "fp32": {
+   "provider": "CPUExecutionProvider",
+   "by_fold": [
+    {
+     "fold": 0,
+     "threshold": 0.09,
+     "ap50": 0.8246085607709971,
+     "ap50_95": 0.2583988679691934,
+     "defective_images": 813,
+     "with_correct_detection": 706,
+     "defect_recall": 0.8683886838868389,
+     "defect_free_images": 46,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 1,
+     "threshold": 0.61,
+     "ap50": 1.0,
+     "ap50_95": 0.5307648362215408,
+     "defective_images": 416,
+     "with_correct_detection": 408,
+     "defect_recall": 0.9807692307692307,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "threshold": 0.16,
+     "ap50": 0.99487879822465,
+     "ap50_95": 0.6054399555875662,
+     "defective_images": 373,
+     "with_correct_detection": 365,
+     "defect_recall": 0.9785522788203753,
+     "defect_free_images": 524,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 3,
+     "threshold": 0.24,
+     "ap50": 0.9929557881161253,
+     "ap50_95": 0.5506365123872892,
+     "defective_images": 377,
+     "with_correct_detection": 375,
+     "defect_recall": 0.9946949602122016,
+     "defect_free_images": 106,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    }
+   ],
+   "ap50_mean": 0.9531107867779431,
+   "ap50_95_mean": 0.4863100430413974,
+   "defective_images": 1979,
+   "with_correct_detection": 1854,
+   "image_defect_recall": 0.9368367862556847,
+   "defect_free_images": 999,
+   "with_any_detection": 0,
+   "image_false_alarm_rate": 0.0
+  },
+  "int8": {
+   "provider": "CPUExecutionProvider",
+   "by_fold": [
+    {
+     "fold": 0,
+     "threshold": 0.09,
+     "ap50": 0.6436876482737491,
+     "ap50_95": 0.19243351448527182,
+     "defective_images": 813,
+     "with_correct_detection": 572,
+     "defect_recall": 0.7035670356703567,
+     "defect_free_images": 46,
+     "with_any_detection": 3,
+     "false_alarm_rate": 0.06521739130434782
+    },
+    {
+     "fold": 1,
+     "threshold": 0.61,
+     "ap50": 0.9943957943196066,
+     "ap50_95": 0.49961617119217316,
+     "defective_images": 416,
+     "with_correct_detection": 378,
+     "defect_recall": 0.9086538461538461,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "threshold": 0.16,
+     "ap50": 0.9885284856682758,
+     "ap50_95": 0.5358731641745373,
+     "defective_images": 373,
+     "with_correct_detection": 362,
+     "defect_recall": 0.9705093833780161,
+     "defect_free_images": 524,
+     "with_any_detection": 2,
+     "false_alarm_rate": 0.003816793893129771
+    },
+    {
+     "fold": 3,
+     "threshold": 0.24,
+     "ap50": 0.9695243567745149,
+     "ap50_95": 0.44331702364346043,
+     "defective_images": 377,
+     "with_correct_detection": 373,
+     "defect_recall": 0.9893899204244032,
+     "defect_free_images": 106,
+     "with_any_detection": 2,
+     "false_alarm_rate": 0.018867924528301886
+    }
+   ],
+   "ap50_mean": 0.8990340712590366,
+   "ap50_95_mean": 0.4178099683738607,
+   "defective_images": 1979,
+   "with_correct_detection": 1685,
+   "image_defect_recall": 0.8514401212733704,
+   "defect_free_images": 999,
+   "with_any_detection": 7,
+   "image_false_alarm_rate": 0.007007007007007007
+  },
+  "pytorch_fp32": {
+   "runtime": "PyTorch on GPU",
+   "by_fold": [
+    {
+     "fold": 0,
+     "threshold": 0.09,
+     "ap50": 0.8243694347106603,
+     "ap50_95": 0.25830031673271664,
+     "defective_images": 813,
+     "with_correct_detection": 706,
+     "defect_recall": 0.8683886838868389,
+     "defect_free_images": 46,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 1,
+     "threshold": 0.61,
+     "ap50": 1.0,
+     "ap50_95": 0.5308656690371799,
+     "defective_images": 416,
+     "with_correct_detection": 408,
+     "defect_recall": 0.9807692307692307,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "threshold": 0.16,
+     "ap50": 0.99487879822465,
+     "ap50_95": 0.6052011075670256,
+     "defective_images": 373,
+     "with_correct_detection": 365,
+     "defect_recall": 0.9785522788203753,
+     "defect_free_images": 524,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 3,
+     "threshold": 0.24,
+     "ap50": 0.9929557881161253,
+     "ap50_95": 0.5506195875057251,
+     "defective_images": 377,
+     "with_correct_detection": 375,
+     "defect_recall": 0.9946949602122016,
+     "defect_free_images": 106,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    }
+   ],
+   "ap50_mean": 0.9530510052628589,
+   "ap50_95_mean": 0.4862466702106618,
+   "defective_images": 1979,
+   "with_correct_detection": 1854,
+   "image_defect_recall": 0.9368367862556847,
+   "defect_free_images": 999,
+   "with_any_detection": 0,
+   "image_false_alarm_rate": 0.0
+  },
+  "pytorch_fp16": {
+   "runtime": "PyTorch on GPU, autocast to float16",
+   "by_fold": [
+    {
+     "fold": 0,
+     "threshold": 0.09,
+     "ap50": 0.8250818936267806,
+     "ap50_95": 0.25890676501634335,
+     "defective_images": 813,
+     "with_correct_detection": 706,
+     "defect_recall": 0.8683886838868389,
+     "defect_free_images": 46,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 1,
+     "threshold": 0.61,
+     "ap50": 1.0,
+     "ap50_95": 0.5306251444827819,
+     "defective_images": 416,
+     "with_correct_detection": 408,
+     "defect_recall": 0.9807692307692307,
+     "defect_free_images": 323,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 2,
+     "threshold": 0.16,
+     "ap50": 0.99487879822465,
+     "ap50_95": 0.6051515479065221,
+     "defective_images": 373,
+     "with_correct_detection": 365,
+     "defect_recall": 0.9785522788203753,
+     "defect_free_images": 524,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    },
+    {
+     "fold": 3,
+     "threshold": 0.24,
+     "ap50": 0.9929705657132879,
+     "ap50_95": 0.549908860053632,
+     "defective_images": 377,
+     "with_correct_detection": 375,
+     "defect_recall": 0.9946949602122016,
+     "defect_free_images": 106,
+     "with_any_detection": 0,
+     "false_alarm_rate": 0.0
+    }
+   ],
+   "ap50_mean": 0.9532328143911796,
+   "ap50_95_mean": 0.48614807936481985,
+   "defective_images": 1979,
+   "with_correct_detection": 1854,
+   "image_defect_recall": 0.9368367862556847,
+   "defect_free_images": 999,
+   "with_any_detection": 0,
+   "image_false_alarm_rate": 0.0
+  }
+ },
+ "latency": {
+  "fp32": {
+   "cpu_4_threads": {
+    "median_ms": 133.9756379602477,
+    "p95_ms": 138.7392503907904,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "provider": "CPUExecutionProvider",
+    "threads": 4,
+    "load_average_1min": 4.77,
+    "includes": "model forward only; image decoding, normalisation and box decoding are outside the timer"
+   },
+   "cpu_1_threads": {
+    "median_ms": 410.27026053052396,
+    "p95_ms": 533.2062287838197,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "provider": "CPUExecutionProvider",
+    "threads": 1,
+    "load_average_1min": 4.24,
+    "includes": "model forward only; image decoding, normalisation and box decoding are outside the timer"
+   }
+  },
+  "int8": {
+   "cpu_4_threads": {
+    "median_ms": 125.0590814743191,
+    "p95_ms": 128.9648600271903,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "provider": "CPUExecutionProvider",
+    "threads": 4,
+    "load_average_1min": 5.38,
+    "includes": "model forward only; image decoding, normalisation and box decoding are outside the timer"
+   },
+   "cpu_1_threads": {
+    "median_ms": 339.8228889564052,
+    "p95_ms": 347.7032587514259,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "provider": "CPUExecutionProvider",
+    "threads": 1,
+    "load_average_1min": 4.37,
+    "includes": "model forward only; image decoding, normalisation and box decoding are outside the timer"
+   }
+  },
+  "pytorch_fp32": {
+   "gpu": {
+    "median_ms": 5.377545021474361,
+    "p95_ms": 5.4060449241660535,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "runtime": "PyTorch 2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "includes": "copy to the GPU, model forward and copy back; image decoding, normalisation and box decoding are outside the timer"
+   }
+  },
+  "pytorch_fp16": {
+   "gpu": {
+    "median_ms": 5.439848522655666,
+    "p95_ms": 5.4993271245621145,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch": 1,
+    "runtime": "PyTorch 2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "includes": "copy to the GPU, model forward and copy back; image decoding, normalisation and box decoding are outside the timer"
+   }
+  }
+ }
+}
