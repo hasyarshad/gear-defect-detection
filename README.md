@@ -96,4 +96,6 @@ python scripts/zero_shot_eval.py --data ../data/gear-cv --owl ../runs/zero_shot/
 python scripts/deploy.py build --fold F
 ```
 
-Ultralytics YOLO is licensed under AGPL-3.0, and RF-DETR, OWLv2 and Qwen3-VL-8B-Instruct under Apache-2.0.
+## Licence
+
+The code is licensed under AGPL-3.0 (see [LICENSE](LICENSE)), the same licence as Ultralytics YOLO, which it uses. RF-DETR, OWLv2 and Qwen3-VL-8B-Instruct are under Apache-2.0, and the Gear dataset is under CC BY 4.0.
